@@ -9,12 +9,12 @@ pygments: true
 # Themes are encouraged to use these universal variables 
 # so be sure to set them if your theme uses them.
 #
-title : Natetronn
+title : natetronn
 tagline: Because I can
 author :
-  name : Natetronn
+  name : natetronn
   email : info@natetronn.com
-  github : Natetronn
+  github : natetronn
   twitter : natetronn
   feedburner : natetronn
 
